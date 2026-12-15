@@ -1,5 +1,5 @@
 /* Chơi ngoại tuyến: tải sẵn toàn bộ game khi cài. Có mạng thì luôn lấy bản mới, mất mạng thì dùng bản đã lưu. */
-const CACHE='chay-pho-7a3cc65c';
+const CACHE='chay-pho-31805fd1';
 const FILES=['./',
  './index.html',
  './style.css',
